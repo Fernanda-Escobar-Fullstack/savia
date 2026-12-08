@@ -1,5 +1,3 @@
-![SAVIA — University library management](docs/assets/savia-banner.svg)
-
 # SAVIA
 
 **A mobile-first university library application for discovering books, managing circulation, and tracking reading progress.**
